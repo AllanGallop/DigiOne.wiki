@@ -1,6 +1,8 @@
 Here I hopefully aim to provide as much assistance as possible troubleshooting based on questions raised via issues and email.
 
-Known issues:
+---
+
+### Known issues
 * [Audio output level too high](https://github.com/AllanGallop/DigiOne/wiki/Audio-Output-too-high)
 * Transformer varience
-* Windows XP Drivers 
+* [PTT Triggers when connecting to radio](https://github.com/AllanGallop/DigiOne/wiki/TX-triggers-when-connecting-Radio)
